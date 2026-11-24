@@ -3,6 +3,9 @@ project:
 
 format:
   html:
+    include-in-header:
+      text: |
+        <meta name="google-site-verification" content="BsgoNjUdvggpGDIo1YxL5i1iFBQZkya-EyVlV-RcHDo" />
     theme:
       - cosmo
     css: styles.css
