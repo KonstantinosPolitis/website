@@ -40,7 +40,7 @@ University of Piraeus, Greece
 </div>
 
 <div class="CV">
-  <a href="CV/CV_Konstantinos_Stavros_Politis_20261027.pdf" target="_blank"> CV </a>
+  <a href="CV/CV_Konstantinos_Stavros_Politis_20261205.pdf" target="_blank"> CV </a>
 </div>
 
 
@@ -49,7 +49,8 @@ University of Piraeus, Greece
 ::: {.content}
 
 Welcome to my website! I am a Ph.D. candidate in Finance at the University of Piraeus and an <a href="https://iffr.gr/" target="_blank">
-IFFR Doctoral Fellow </a>. My research lies at the
+IFFR Doctoral Fellow </a>. I have successfully defended my doctoral thesis and I am now awaiting formal conferral of my degree
+and looking forward to the graduation ceremony. My research lies at the
 intersection of empirical asset pricing, sustainable finance, option-implied expected returns, and textual analysis,
 with a particular focus on how corporate labor misconduct is reflected in financial markets.
 
