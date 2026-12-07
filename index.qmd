@@ -178,7 +178,7 @@ George Skiadopoulos
 <summary>Abstract</summary>
 <p>
 We examine whether corporate labor misconduct risk is priced in the cross-section of U.S. corporate bond returns over
-2007–2024. Using the firm-level textual measures of \textcite{Politis_Skiadopoulos_2026} and transaction-based bond
+2007–2024. Using the firm-level textual measures of Politis and Skiadopoulos (2026) and transaction-based bond
 returns from Enhanced TRACE, we find no evidence of a pervasive labor risk premium in univariate portfolio sorts or
 bond-level cross-sectional regressions. Bivariate sorts reveal a premium associated with employment discrimination risk
 among financially vulnerable issuers, however, this result disappears when portfolios are formed within industries.
