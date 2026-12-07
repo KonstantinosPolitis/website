@@ -48,7 +48,7 @@ University of Piraeus, Greece
 
 ::: {.content}
 
-Welcome to my website! I am a Ph.D. candidate in Finance at the University of Piraeus and an <a href="https://iffr.gr/" target="_blank">
+Welcome to my website! I am a Ph.D. graduate in Finance at the University of Piraeus and an <a href="https://iffr.gr/" target="_blank">
 IFFR Doctoral Fellow </a>. I have successfully defended my doctoral thesis and I am now awaiting formal conferral of my degree, looking forward to the graduation ceremony. My research lies at the
 intersection of empirical asset pricing, sustainable finance, option-implied expected returns, and textual analysis,
 with a particular focus on how corporate labor misconduct is reflected in financial markets.
