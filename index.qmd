@@ -40,7 +40,7 @@ University of Piraeus, Greece
 </div>
 
 <div class="CV">
-  <a href="CV/CV_Konstantinos_Stavros_Politis_20261205.pdf" target="_blank"> CV </a>
+  <a href="CV/CV_Konstantinos_Stavros_Politis_20261207.pdf" target="_blank"> CV </a>
 </div>
 
 
